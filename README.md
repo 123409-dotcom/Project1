@@ -8,3 +8,76 @@ My procedure to build:
 [] Creating the solution to the problem
 [] 
 
+MODERN BACKEND ENGINEERING IN THE AI ERA ROADMAP
+
+|---1. Programming Fundamentals 
+|   |---Javascripts
+|   |---Typescript
+|   |---Pythin
+|   |---Go
+|   |---Java
+|   |---Data structures & Algorithmns
+|   |---Object oriented Programming
+|   |---Functional programming
+|   |---Error Handling
+|   |---Asynchronous programming
+|
+|---2. Development Environment & Tools
+|   |---Linux commands line
+|   |---Git&Github   
+|   |---Vs code
+|   |---Terminal & Shell scripting
+|   |---Packages Managers
+|   |---Environments variables
+|   |---Debugging tools
+|   |---Developer productivity
+|   
+|---3. Web&Internet Fundamentals   
+|   |---How the internet works
+|   |---Client-sever Architecture
+|   |---HTTP&HTTPS
+|   |---DNS
+|   |---TCP/IP
+|   |---TLS & SSL
+|   |---Request-Response Lifecycle
+|   |---Cookies 7 Sessions
+|   |---CORS
+|   |---WebSockets
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
+|
+|
