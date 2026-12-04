@@ -43,41 +43,66 @@ MODERN BACKEND ENGINEERING IN THE AI ERA ROADMAP
 |   |---Cookies 7 Sessions
 |   |---CORS
 |   |---WebSockets
+|   
+|---4. Backend Framewokr & Runtime Environments
+|   |---Node.js
+|   |   |---Event loop
+|   |   |---Stream & Buffers
+|   |   |---Work Threads
+|   |   |---Node.js APIs
+|   |---Express.js
+|   |---NestJS
+|   |---Fastfy
+|   |---FastAPI
+|   |---Django
+|   |---Spring Boot
+|   |---Go Fiber
+|   |---Framework Architecture
 |
+|---5. API Development & Design
+|   |---Rest APPII design
+|   |---GraphQL
+|   |---gRPC
+|   |---Webhooks
+|   |---Websockets & Server-Sent Events
+|   |---API Versioning
+|   |---Pagination & Filtering
+|   |---Rate Limiting
+|   |---API Documentation
+|   |---OpenAPI & Swagger
+|   |---API Gateways
+|   |---API Testing
 |
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-|
-
-|
-|
+|---6. Database Engineering 
+|   |---Relational  Databases
+|   |   |---PostgresSQL
+|   |   |---MYSQL
+|   |   |---SQL
+|   |   |---Joins & Indexes
+|   |   |---Transactions
+|   |   |---Query optimization
+|   |---NoSQL Databases
+|   |   |---MangoDB
+|   |   |---DynamoDB
+|   |   |---Documnent Modelling
+|   |---Redis
+|   |---Databases Sharding
+|   |---Database Replication
+|   |---Database Migrations
+|   |---ORPM & Query Builders
+|   |---Database Backup & Recovery
+|   
+|---7.Authentication & Authorization
+|   |---Authentication Fundmentals
+|   |---Session Based Authentications
+|   |---JWT
+|   |---OAuth 2.0
+|   |---OpenID Connect
+|   |
+|   |
+|   |
+|   |
+|   |
+|   |
+|   |
+|   |
